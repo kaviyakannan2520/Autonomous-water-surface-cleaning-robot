@@ -66,4 +66,4 @@ All load-bearing subsystems are designed with a safety factor of 1.5.
 - Kaviya K
 
 ## Institution
-Vellore Institute of Technology
+Kongunadu college of engineering and technology 
